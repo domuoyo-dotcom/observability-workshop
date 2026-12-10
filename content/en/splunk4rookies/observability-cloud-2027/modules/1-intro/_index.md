@@ -8,6 +8,8 @@ description: In one hour, we take you through hands-on troubleshooting against a
 badge: "New"
 aliases:
   - /splunk4rookies/o11y-rookies-26/modules/1-intro/
+product:
+  - ["O11Y", "Observability Cloud", "pink"]
 params:
   images:
     - images/featured-o11y.webp

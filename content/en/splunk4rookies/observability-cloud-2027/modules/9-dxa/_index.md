@@ -7,6 +7,10 @@ authors: ["Sarah Ware"]
 description: Understand user behavior, friction, and conversion in Astronomy Shop using DXA -- no code changes required.
 aliases:
   - /splunk4rookies/o11y-rookies-26/modules/9-dxa/
+product:
+  - ["O11Y", "Observability Cloud", "pink"]
+  - ["DEM", "Digital Experience Monitoring", "green"]
+  - ["DXA", "Digital Experience Analytics", "magenta"]
 params:
   images:
     - images/funnel.webp

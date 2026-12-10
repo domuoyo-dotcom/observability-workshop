@@ -5,6 +5,10 @@ layout: chapter
 time: 60 minutes
 authors: ["Sarah Ware"]
 description: Monitor real user experiences and set up proactive tests so you catch problems before your users complain online.
+product:
+  - ["O11Y", "Observability Cloud", "pink"]
+  - ["DEM", "Digital Experience Monitoring", "green"]
+  - ["RUM", "Real User Monitoring", "purple"]
 params:
   images:
     - images/rum.webp

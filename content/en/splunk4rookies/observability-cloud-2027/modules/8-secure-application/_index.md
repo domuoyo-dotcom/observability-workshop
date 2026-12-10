@@ -10,6 +10,10 @@ aliases:
   - /observability-cloud-2027/8-secure-application/
   - /o11y-rookies-26/8-secure-application/
   - /splunk4rookies/o11y-rookies-26/modules/8-secure-application/
+product:
+  - ["O11Y", "Observability Cloud", "pink"]
+  - ["APM", "Application Monitoring", "indigo"]
+  - ["Security", "Secure Application", "green"]
 params:
   images:
     - images/secureapp.webp
