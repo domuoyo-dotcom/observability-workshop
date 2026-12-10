@@ -11,7 +11,6 @@ aliases:
   - /splunk4rookies/o11y-rookies-26/modules/10-metric-explorer/
 product:
   - ["O11Y", "Observability Cloud", "pink"]
-  - ["APM", "Application Monitoring", "indigo"]
   - ["Metrics", "Metric Explorer", "orange"]
 params:
   images:
