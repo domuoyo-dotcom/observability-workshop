@@ -1,6 +1,6 @@
 ---
-title: Application Security
-linkTitle: Application Security
+title: Active Defense for the AI Era
+linkTitle: Active Defense for the AI Era
 weight: 8
 layout: chapter
 time: 45 minutes
